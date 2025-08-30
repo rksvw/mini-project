@@ -14,7 +14,7 @@ body {
   font-family: sans-serif;
 }
 
-.parent {
+.component {
   display: flex;
   background-color: white;
   width: 400px;
@@ -69,15 +69,13 @@ p {
     font-size: 14px;
   }
 
-  .parent {
+  .component {
     width: 300px;
     height: 470px;
   }
 }
 
-
 @media (max-width: 500px) {
-
   .content {
     width: 100%;
   }
@@ -92,7 +90,7 @@ p {
     font-size: 10px;
   }
 
-  .parent {
+  .component {
     width: 240px;
     height: 360px;
   }
